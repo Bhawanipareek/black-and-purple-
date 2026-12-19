@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lookbook — VELVET ROOM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar scrolled" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand">VELVET ROOM</a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html#new-in" class="nav-link">NEW IN</a>
+        <a href="collections.html" class="nav-link">COLLECTIONS</a>
+        <a href="lookbook.html" class="nav-link" style="color: var(--gold-light);">LOOKBOOK</a>
+        <a href="about.html" class="nav-link">ABOUT</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="collections.html" class="icon-btn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <path d="m20.5 20.5-4.2-4.2"></path>
+          </svg>
+        </a>
+        <a href="about.html#appointment" class="icon-btn" aria-label="Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="4"></circle>
+            <path d="M5 20a7 7 0 0 1 14 0"></path>
+          </svg>
+        </a>
+        <button class="icon-btn cart-btn" id="cartBtn" aria-label="Shopping Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 7h12l-1 13H7L6 7Z"></path>
+            <path d="M9 7V6a3 3 0 0 1 6 0v1"></path>
+          </svg>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="index.html#new-in" class="mobile-nav-link">NEW IN</a>
+      <a href="collections.html" class="mobile-nav-link">COLLECTIONS</a>
+      <a href="lookbook.html" class="mobile-nav-link">LOOKBOOK</a>
+      <a href="about.html" class="mobile-nav-link">ABOUT</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <p class="section-eyebrow">EDITORIAL CAMPAIGN</p>
+        <h1 class="page-hero-title">SPRING — SUMMER '26 LOOKBOOK</h1>
+        <p class="page-hero-sub">A study in midnight amethyst silk, sculpted velvet drapes, and luminous 22K gold.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-inner">
+        <div class="lookbook-grid">
+          <article class="look-card span-7">
+            <img src="assets/hero-model.jpg" alt="Look 01 — The Moonlit Muse" />
+            <div class="look-caption">
+              <div>
+                <span class="collection-tag">LOOK 01</span>
+                <h2 class="collection-name">THE MOONLIT MUSE</h2>
+                <p class="collection-desc">Amethyst Zari Silk Drape &amp; Chandrika 22K Jhumkas</p>
+              </div>
+              <button class="cta-btn" type="button" data-add="amethyst-silk-saree">SHOP LOOK</button>
+            </div>
+          </article>
+
+          <article class="look-card span-5">
+            <img src="assets/product-velvet.jpg" alt="Look 02 — Midnight Plum Cape" />
+            <div class="look-caption">
+              <div>
+                <span class="collection-tag">LOOK 02</span>
+                <h2 class="collection-name">MIDNIGHT PLUM CAPE</h2>
+                <p class="collection-desc">Hand-embroidered floral gold zardozi</p>
+              </div>
+              <button class="cta-btn" type="button" data-add="midnight-velvet-cape">ADD</button>
+            </div>
+          </article>
+
+          <article class="look-card span-6">
+            <img src="assets/product-jhumka.jpg" alt="Look 03 — Temple Filigree" />
+            <div class="look-caption">
+              <div>
+                <span class="collection-tag">LOOK 03</span>
+                <h2 class="collection-name">CHANDRIKA JHUMKAS</h2>
+                <p class="collection-desc">22K filigree gold accented with freshwater pearls</p>
+              </div>
+              <button class="cta-btn" type="button" data-add="chandrika-jhumkas">ADD</button>
+            </div>
+          </article>
+
+          <article class="look-card span-6">
+            <img src="assets/product-hairpiece.jpg" alt="Look 04 — Gilded Bloom" />
+            <div class="look-caption">
+              <div>
+                <span class="collection-tag">LOOK 04</span>
+                <h2 class="collection-name">GILDED BLOOM SET</h2>
+                <p class="collection-desc">Enamel floral hair ornament &amp; matching cuff</p>
+              </div>
+              <button class="cta-btn" type="button" data-add="bloom-hair-cuff-set">ADD</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand">VELVET ROOM</a>
+        <p class="footer-brand-desc">Drapes for the modern muse. Luxury silk couture, velvet silhouettes, and heirloom jewels.</p>
+      </div>
+      <div>
+        <h4 class="footer-heading">EXPLORE</h4>
+        <div class="footer-links">
+          <a href="index.html#new-in">New In</a>
+          <a href="collections.html">Collections</a>
+          <a href="lookbook.html">Lookbook</a>
+          <a href="about.html">About the Atelier</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">CLIENT CARE</h4>
+        <div class="footer-links">
+          <a href="about.html#appointment">Private Appointments</a>
+          <a href="collections.html">Sizing &amp; Draping Guide</a>
+          <a href="about.html">Shipping &amp; Returns</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">ATELIER</h4>
+        <div class="footer-links">
+          <a href="about.html">Jaipur • Mumbai • London</a>
+          <a href="mailto:concierge@velvetroom.com">concierge@velvetroom.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 VELVET ROOM ATELIER. ALL RIGHTS RESERVED.</span>
+      <span>SPRING — SUMMER '26</span>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag">
+    <div class="drawer-header">
+      <h3 class="drawer-title">YOUR BAG</h3>
+      <button class="drawer-close" id="closeCartBtn" aria-label="Close bag">×</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0</strong>
+      </div>
+      <button class="cta-btn" id="checkoutBtn" type="button" style="width: 100%;">PROCEED TO CHECKOUT</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

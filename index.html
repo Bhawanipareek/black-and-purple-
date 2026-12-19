@@ -16,29 +16,29 @@
   <!-- Header Navigation -->
   <header class="navbar" id="navbar">
     <div class="nav-container">
-      <a href="#" class="brand" aria-label="VELVET ROOM Home">VELVET ROOM</a>
+      <a href="index.html" class="brand" aria-label="VELVET ROOM Home">VELVET ROOM</a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#new-in" class="nav-link">NEW IN</a>
-        <a href="#collections" class="nav-link">COLLECTIONS</a>
-        <a href="#lookbook" class="nav-link">LOOKBOOK</a>
-        <a href="#about" class="nav-link">ABOUT</a>
+        <a href="index.html#new-in" class="nav-link">NEW IN</a>
+        <a href="collections.html" class="nav-link">COLLECTIONS</a>
+        <a href="lookbook.html" class="nav-link">LOOKBOOK</a>
+        <a href="about.html" class="nav-link">ABOUT</a>
       </nav>
 
       <div class="nav-actions">
-        <button class="icon-btn" id="searchBtn" aria-label="Search" title="Search">
+        <a href="collections.html" class="icon-btn" aria-label="Search" title="Browse Collection">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="11" cy="11" r="7.5"></circle>
             <path d="m20.5 20.5-4.2-4.2"></path>
           </svg>
-        </button>
+        </a>
 
-        <button class="icon-btn" id="accountBtn" aria-label="Account" title="Account">
+        <a href="about.html#appointment" class="icon-btn" aria-label="Account" title="Private Styling">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="8" r="4"></circle>
             <path d="M5 20a7 7 0 0 1 14 0"></path>
           </svg>
-        </button>
+        </a>
 
         <button class="icon-btn cart-btn" id="cartBtn" aria-label="Shopping Bag" title="Shopping Bag">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
@@ -57,15 +57,15 @@
 
     <!-- Mobile Menu Drawer -->
     <div class="mobile-nav" id="mobileNav" aria-hidden="true">
-      <a href="#new-in" class="mobile-nav-link">NEW IN</a>
-      <a href="#collections" class="mobile-nav-link">COLLECTIONS</a>
-      <a href="#lookbook" class="mobile-nav-link">LOOKBOOK</a>
-      <a href="#about" class="mobile-nav-link">ABOUT</a>
+      <a href="index.html#new-in" class="mobile-nav-link">NEW IN</a>
+      <a href="collections.html" class="mobile-nav-link">COLLECTIONS</a>
+      <a href="lookbook.html" class="mobile-nav-link">LOOKBOOK</a>
+      <a href="about.html" class="mobile-nav-link">ABOUT</a>
     </div>
   </header>
 
-  <!-- Full-Viewport Hero Section -->
   <main>
+    <!-- Full-Viewport Hero Section (Exact Velvet Room Design) -->
     <section class="hero" id="hero">
       <div class="hero-media">
         <img
@@ -88,7 +88,7 @@
 
           <p class="hero-subtitle" id="heroSubtitle">Drapes for the modern muse.</p>
 
-          <a href="#collections" class="cta-btn" id="exploreBtn">
+          <a href="collections.html" class="cta-btn" id="exploreBtn">
             <span>EXPLORE COLLECTION</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M5 12h14"></path>
@@ -97,7 +97,7 @@
           </a>
         </div>
 
-        <!-- Bottom-Left Editorial Slide Pagination -->
+        <!-- Bottom-Left Pagination -->
         <div class="hero-pagination" role="tablist" aria-label="Hero Slides">
           <button class="page-item active" data-slide="0" role="tab" aria-selected="true">
             <span>01</span>
@@ -114,7 +114,225 @@
         </div>
       </div>
     </section>
+
+    <!-- Luxury Marquee Strip -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">SPRING — SUMMER '26</span>
+        <span class="marquee-dot">✦</span>
+        <span class="marquee-item">HANDWOVEN MULBERRY SILK</span>
+        <span class="marquee-dot">✦</span>
+        <span class="marquee-item">22K FILIGREE GOLD</span>
+        <span class="marquee-dot">✦</span>
+        <span class="marquee-item">VELVET ROOM ATELIER</span>
+        <span class="marquee-dot">✦</span>
+        <span class="marquee-item">SPRING — SUMMER '26</span>
+        <span class="marquee-dot">✦</span>
+        <span class="marquee-item">HANDWOVEN MULBERRY SILK</span>
+        <span class="marquee-dot">✦</span>
+        <span class="marquee-item">22K FILIGREE GOLD</span>
+        <span class="marquee-dot">✦</span>
+        <span class="marquee-item">VELVET ROOM ATELIER</span>
+        <span class="marquee-dot">✦</span>
+      </div>
+    </div>
+
+    <!-- Curated Collections -->
+    <section class="section" id="collections">
+      <div class="section-inner">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">CURATED CHAPTERS</p>
+            <h2 class="section-title">Signature <span>Collections</span></h2>
+          </div>
+          <a href="collections.html" class="section-link">
+            <span>View All Collections</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <div class="collections-grid">
+          <a href="collections.html?category=silk" class="collection-card">
+            <img src="assets/product-silk.jpg" alt="Amethyst Handwoven Silk Drapes" />
+            <div class="collection-overlay">
+              <span class="collection-tag">CHAPTER 01</span>
+              <h3 class="collection-name">AMETHYST SILKS</h3>
+              <p class="collection-desc">Fluid mulberry drapes bordered in antique zari.</p>
+            </div>
+          </a>
+
+          <a href="collections.html?category=velvet" class="collection-card">
+            <img src="assets/product-velvet.jpg" alt="Midnight Velvet Couture" />
+            <div class="collection-overlay">
+              <span class="collection-tag">CHAPTER 02</span>
+              <h3 class="collection-name">VELVET COUTURE</h3>
+              <p class="collection-desc">Plush midnight-plum capes embroidered in gold.</p>
+            </div>
+          </a>
+
+          <a href="collections.html?category=jewels" class="collection-card">
+            <img src="assets/product-jhumka.jpg" alt="Heirloom 22K Gold Jewels" />
+            <div class="collection-overlay">
+              <span class="collection-tag">CHAPTER 03</span>
+              <h3 class="collection-name">GILDED JEWELS</h3>
+              <p class="collection-desc">Sculptural 22K filigree jhumkas &amp; hairpieces.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- New In — Featured Pieces -->
+    <section class="section section-alt" id="new-in">
+      <div class="section-inner">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">NEW ARRIVALS</p>
+            <h2 class="section-title">Spring — Summer <span>'26 Edit</span></h2>
+          </div>
+          <a href="collections.html" class="section-link">
+            <span>Shop Full Catalog</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <div class="products-grid" id="homeProductsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Editorial Lookbook Feature -->
+    <section class="section" id="lookbook">
+      <div class="section-inner">
+        <div class="editorial-split">
+          <div class="editorial-image-wrap">
+            <img src="assets/hero-model.jpg" alt="Velvet Room Spring Summer 26 Campaign" />
+          </div>
+
+          <div class="editorial-copy">
+            <p class="section-eyebrow">CAMPAIGN LOOKBOOK</p>
+            <h2 class="section-title">Moonlit <span>Elegance</span></h2>
+            <p>
+              Photographed beneath a luminous golden horizon, our Spring — Summer '26 lookbook celebrates the effortless sweep of royal purple silk paired with timeless temple gold artistry.
+            </p>
+            <a href="lookbook.html" class="cta-btn">
+              <span>VIEW LOOKBOOK</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"></path>
+                <path d="m13 6 6 6-6 6"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Atelier Pillars -->
+    <section class="section section-alt">
+      <div class="section-inner">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">THE ATELIER PROMISE</p>
+            <h2 class="section-title">Crafted to <span>Endure</span></h2>
+          </div>
+          <a href="about.html" class="section-link">
+            <span>Our Story</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-num">01</div>
+            <h3 class="pillar-title">PURE MULBERRY SILK</h3>
+            <p class="pillar-text">Woven on heritage handlooms using custom-dyed amethyst and midnight plum threads for an unmistakable liquid drape.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">02</div>
+            <h3 class="pillar-title">ARTISAN GOLDWORK</h3>
+            <p class="pillar-text">Every jhumka, floral hair ornament, and zari border is hand-finished by master goldsmiths and embroidery karigars.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">03</div>
+            <h3 class="pillar-title">BESPOKE FITTING</h3>
+            <p class="pillar-text">Complimentary private styling consultations and worldwide express delivery in signature velvet keepsake trunks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Private List Newsletter -->
+    <section class="section">
+      <div class="section-inner">
+        <div class="newsletter-box">
+          <div>
+            <p class="section-eyebrow">PRIVATE ACCESS</p>
+            <h2 class="section-title">Join the <span>Velvet Room</span></h2>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" class="newsletter-input" placeholder="Enter your email address" required />
+            <button type="submit" class="cta-btn">JOIN</button>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand">VELVET ROOM</a>
+        <p class="footer-brand-desc">Drapes for the modern muse. Luxury silk couture, velvet silhouettes, and heirloom jewels.</p>
+      </div>
+      <div>
+        <h4 class="footer-heading">EXPLORE</h4>
+        <div class="footer-links">
+          <a href="index.html#new-in">New In</a>
+          <a href="collections.html">Collections</a>
+          <a href="lookbook.html">Lookbook</a>
+          <a href="about.html">About the Atelier</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">CLIENT CARE</h4>
+        <div class="footer-links">
+          <a href="about.html#appointment">Private Appointments</a>
+          <a href="collections.html">Sizing &amp; Draping Guide</a>
+          <a href="about.html">Shipping &amp; Returns</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">ATELIER</h4>
+        <div class="footer-links">
+          <a href="about.html">Jaipur • Mumbai • London</a>
+          <a href="mailto:concierge@velvetroom.com">concierge@velvetroom.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 VELVET ROOM ATELIER. ALL RIGHTS RESERVED.</span>
+      <span>SPRING — SUMMER '26</span>
+    </div>
+  </footer>
+
+  <!-- Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag">
+    <div class="drawer-header">
+      <h3 class="drawer-title">YOUR BAG</h3>
+      <button class="drawer-close" id="closeCartBtn" aria-label="Close bag">×</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0</strong>
+      </div>
+      <button class="cta-btn" id="checkoutBtn" type="button" style="width: 100%;">PROCEED TO CHECKOUT</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>
