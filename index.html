@@ -3,204 +3,118 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NAYANA — Luxury Silk Couture & Fine Jewels</title>
+  <title>VELVET ROOM — Drapes for the Modern Muse</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Top Announcement Bar -->
-  <div class="announcement-bar">
-    <span>Complimentary Express Worldwide Shipping on Orders Over $250</span>
-    <span class="announcement-divider">•</span>
-    <a href="#featured" class="announcement-link">Explore Festive Edit '26</a>
-  </div>
-
-  <!-- Navigation -->
+  <!-- Header Navigation -->
   <header class="navbar" id="navbar">
     <div class="nav-container">
-      <a href="#" class="brand" aria-label="NAYANA Home">
-        <span class="brand-name">NAYANA</span>
-        <span class="brand-sub">ATELIER</span>
-      </a>
+      <a href="#" class="brand" aria-label="VELVET ROOM Home">VELVET ROOM</a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#collections" class="nav-link active">New Arrivals</a>
-        <a href="#silk" class="nav-link">Silk Couture</a>
-        <a href="#jewels" class="nav-link">Fine Jewels</a>
-        <a href="#bridal" class="nav-link">Bridal</a>
-        <a href="#lookbook" class="nav-link">Lookbook</a>
+        <a href="#new-in" class="nav-link">NEW IN</a>
+        <a href="#collections" class="nav-link">COLLECTIONS</a>
+        <a href="#lookbook" class="nav-link">LOOKBOOK</a>
+        <a href="#about" class="nav-link">ABOUT</a>
       </nav>
 
       <div class="nav-actions">
-        <button class="icon-btn" aria-label="Search" title="Search">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8"></circle>
-            <path d="m21 21-4.3-4.3"></path>
+        <button class="icon-btn" id="searchBtn" aria-label="Search" title="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <path d="m20.5 20.5-4.2-4.2"></path>
           </svg>
         </button>
 
-        <button class="icon-btn" aria-label="Wishlist" title="Wishlist">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+        <button class="icon-btn" id="accountBtn" aria-label="Account" title="Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="4"></circle>
+            <path d="M5 20a7 7 0 0 1 14 0"></path>
           </svg>
         </button>
 
         <button class="icon-btn cart-btn" id="cartBtn" aria-label="Shopping Bag" title="Shopping Bag">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
-            <path d="M3 6h18"></path>
-            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 7h12l-1 13H7L6 7Z"></path>
+            <path d="M9 7V6a3 3 0 0 1 6 0v1"></path>
           </svg>
           <span class="cart-badge" id="cartCount">0</span>
         </button>
 
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
           <span></span>
           <span></span>
         </button>
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
+    <!-- Mobile Menu Drawer -->
     <div class="mobile-nav" id="mobileNav" aria-hidden="true">
-      <a href="#collections" class="mobile-nav-link">New Arrivals</a>
-      <a href="#silk" class="mobile-nav-link">Silk Couture</a>
-      <a href="#jewels" class="mobile-nav-link">Fine Jewels</a>
-      <a href="#bridal" class="mobile-nav-link">Bridal</a>
-      <a href="#lookbook" class="mobile-nav-link">Lookbook</a>
+      <a href="#new-in" class="mobile-nav-link">NEW IN</a>
+      <a href="#collections" class="mobile-nav-link">COLLECTIONS</a>
+      <a href="#lookbook" class="mobile-nav-link">LOOKBOOK</a>
+      <a href="#about" class="mobile-nav-link">ABOUT</a>
     </div>
   </header>
 
-  <!-- Hero Section -->
+  <!-- Full-Viewport Hero Section -->
   <main>
     <section class="hero" id="hero">
-      <!-- Background Visual Layer -->
       <div class="hero-media">
         <img
           src="assets/hero-model.jpg"
-          alt="Model draped in royal purple silk wearing handcrafted 22k gold jhumkas against a glowing golden moon"
+          alt="Model draped in royal purple silk wearing handcrafted gold jhumkas against a glowing golden moon"
           class="hero-image"
           id="heroImage"
         />
-        <div class="hero-overlay-left"></div>
-        <div class="hero-overlay-bottom"></div>
-        <div class="hero-glow"></div>
+        <div class="hero-vignette"></div>
       </div>
 
-      <!-- Interactive Product Hotspots (Desktop) -->
-      <button
-        class="hotspot hotspot-earring active"
-        data-product="jhumka"
-        aria-label="Inspect Chandrika 22K Gold Jhumkas"
-      >
-        <span class="hotspot-ping"></span>
-        <span class="hotspot-dot"></span>
-      </button>
+      <div class="hero-inner">
+        <div class="hero-content" id="heroContent">
+          <p class="hero-eyebrow" id="heroEyebrow">SPRING — SUMMER '26</p>
 
-      <button
-        class="hotspot hotspot-silk"
-        data-product="silk"
-        aria-label="Inspect Amethyst Silk Drape"
-      >
-        <span class="hotspot-ping"></span>
-        <span class="hotspot-dot"></span>
-      </button>
-
-      <!-- Hero Foreground Content -->
-      <div class="hero-container">
-        <div class="hero-content">
-          <div class="hero-eyebrow">
-            <span class="eyebrow-line"></span>
-            <span>FESTIVE COUTURE '26 &nbsp;•&nbsp; LIMITED EDITION</span>
-          </div>
-
-          <h1 class="hero-title">
-            Draped in<br />
-            <span class="title-accent">Midnight Silk</span> &amp; Gold
+          <h1 class="hero-title" id="heroTitle">
+            <span>VELVET</span>
+            <span>ROOM</span>
           </h1>
 
-          <p class="hero-description">
-            Handwoven amethyst mulberry silks paired with heirloom 22K temple gold jhumkas—crafted for luminous, unforgettable evenings.
-          </p>
+          <p class="hero-subtitle" id="heroSubtitle">Drapes for the modern muse.</p>
 
-          <div class="hero-cta-group">
-            <a href="#shop" class="btn btn-primary" id="shopNowBtn">
-              <span>Shop the Collection</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 12h14"></path>
-                <path d="m12 5 7 7-7 7"></path>
-              </svg>
-            </a>
-
-            <a href="#lookbook" class="btn btn-secondary">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                <polygon points="6 3 20 12 6 21 6 3"></polygon>
-              </svg>
-              <span>Watch Campaign Film</span>
-            </a>
-          </div>
-
-          <div class="hero-metrics">
-            <div class="metric">
-              <span class="metric-value">22K</span>
-              <span class="metric-label">Hallmarked Gold</span>
-            </div>
-            <div class="metric-sep"></div>
-            <div class="metric">
-              <span class="metric-value">100%</span>
-              <span class="metric-label">Pure Mulberry Silk</span>
-            </div>
-            <div class="metric-sep"></div>
-            <div class="metric">
-              <span class="metric-value">48h</span>
-              <span class="metric-label">Global Dispatch</span>
-            </div>
-          </div>
+          <a href="#collections" class="cta-btn" id="exploreBtn">
+            <span>EXPLORE COLLECTION</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"></path>
+              <path d="m13 6 6 6-6 6"></path>
+            </svg>
+          </a>
         </div>
 
-        <!-- Shop the Look Floating Card -->
-        <aside class="shop-look-card" aria-label="Shop the Look">
-          <div class="shop-look-header">
-            <span class="shop-look-tag">SHOP THE LOOK</span>
-            <div class="shop-look-tabs" role="tablist">
-              <button class="look-tab active" data-product="jhumka" role="tab" aria-selected="true">01</button>
-              <button class="look-tab" data-product="silk" role="tab" aria-selected="false">02</button>
-            </div>
-          </div>
-
-          <div class="shop-look-body">
-            <p class="product-category" id="cardCategory">FINE JEWELRY</p>
-            <h2 class="product-title" id="cardTitle">Chandrika Gold Jhumkas</h2>
-            <p class="product-meta" id="cardMeta">22K Filigree Gold • Hand-strung Pearls</p>
-
-            <div class="shop-look-footer">
-              <span class="product-price" id="cardPrice">$340</span>
-              <button class="quick-add-btn" id="quickAddBtn" type="button">
-                <span>+ Add to Bag</span>
-              </button>
-            </div>
-          </div>
-        </aside>
-      </div>
-
-      <!-- Scroll Hint -->
-      <div class="scroll-indicator" aria-hidden="true">
-        <span>Scroll to Discover</span>
-        <div class="scroll-line"></div>
+        <!-- Bottom-Left Editorial Slide Pagination -->
+        <div class="hero-pagination" role="tablist" aria-label="Hero Slides">
+          <button class="page-item active" data-slide="0" role="tab" aria-selected="true">
+            <span>01</span>
+            <span class="page-line"></span>
+          </button>
+          <button class="page-item" data-slide="1" role="tab" aria-selected="false">
+            <span>02</span>
+            <span class="page-line"></span>
+          </button>
+          <button class="page-item" data-slide="2" role="tab" aria-selected="false">
+            <span>03</span>
+            <span class="page-line"></span>
+          </button>
+        </div>
       </div>
     </section>
   </main>
-
-  <!-- Toast Notification -->
-  <div class="toast" id="toast" role="status" aria-live="polite">
-    <span class="toast-dot"></span>
-    <span id="toastMessage">Added to your bag</span>
-  </div>
 
   <script src="script.js"></script>
 </body>

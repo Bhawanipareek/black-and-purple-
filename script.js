@@ -1,89 +1,67 @@
-const products = {
-  jhumka: {
-    category: "FINE JEWELRY",
-    title: "Chandrika Gold Jhumkas",
-    meta: "22K Filigree Gold • Hand-strung Pearls",
-    price: "$340",
+const slides = [
+  {
+    eyebrow: "SPRING — SUMMER '26",
+    lines: ["VELVET", "ROOM"],
+    subtitle: "Drapes for the modern muse.",
+    cta: "EXPLORE COLLECTION",
   },
-  silk: {
-    category: "SILK COUTURE",
-    title: "Amethyst Mulberry Drape",
-    meta: "Pure Handwoven Silk • Festive Edit '26",
-    price: "$580",
+  {
+    eyebrow: "FESTIVE EDIT '26",
+    lines: ["GOLDEN", "HOUR"],
+    subtitle: "Heirloom silk meets luminous gold.",
+    cta: "SHOP FESTIVE EDIT",
   },
-};
-
-let activeProductKey = "jhumka";
-let cartCount = 0;
-let toastTimer = null;
+  {
+    eyebrow: "ATELIER CAPSULE",
+    lines: ["AMETHYST", "SILK"],
+    subtitle: "Handwoven silhouettes for moonlit nights.",
+    cta: "VIEW LOOKBOOK",
+  },
+];
 
 const navbar = document.getElementById("navbar");
+const heroSection = document.getElementById("hero");
 const heroImage = document.getElementById("heroImage");
+const heroContent = document.getElementById("heroContent");
+const heroEyebrow = document.getElementById("heroEyebrow");
+const heroTitle = document.getElementById("heroTitle");
+const heroSubtitle = document.getElementById("heroSubtitle");
+const exploreBtnText = document.querySelector("#exploreBtn span");
+const pageItems = document.querySelectorAll(".page-item");
 const mobileMenuBtn = document.getElementById("mobileMenuBtn");
 const mobileNav = document.getElementById("mobileNav");
-const cartBadge = document.getElementById("cartCount");
-const quickAddBtn = document.getElementById("quickAddBtn");
-const toast = document.getElementById("toast");
-const toastMessage = document.getElementById("toastMessage");
 
-const cardCategory = document.getElementById("cardCategory");
-const cardTitle = document.getElementById("cardTitle");
-const cardMeta = document.getElementById("cardMeta");
-const cardPrice = document.getElementById("cardPrice");
+let activeSlide = 0;
 
-const lookTabs = document.querySelectorAll(".look-tab");
-const hotspots = document.querySelectorAll(".hotspot");
+function setSlide(index) {
+  if (index === activeSlide || !slides[index]) return;
+  activeSlide = index;
 
-function selectProduct(key) {
-  const item = products[key];
-  if (!item) return;
-
-  activeProductKey = key;
-  cardCategory.textContent = item.category;
-  cardTitle.textContent = item.title;
-  cardMeta.textContent = item.meta;
-  cardPrice.textContent = item.price;
-
-  lookTabs.forEach((tab) => {
-    const isActive = tab.dataset.product === key;
-    tab.classList.toggle("active", isActive);
-    tab.setAttribute("aria-selected", String(isActive));
+  pageItems.forEach((btn, i) => {
+    const isCurrent = i === index;
+    btn.classList.toggle("active", isCurrent);
+    btn.setAttribute("aria-selected", String(isCurrent));
   });
 
-  hotspots.forEach((spot) => {
-    spot.classList.toggle("active", spot.dataset.product === key);
+  heroContent.classList.add("switching");
+
+  setTimeout(() => {
+    const slide = slides[index];
+    heroEyebrow.textContent = slide.eyebrow;
+    heroTitle.innerHTML = slide.lines.map((line) => `<span>${line}</span>`).join("");
+    heroSubtitle.textContent = slide.subtitle;
+    exploreBtnText.textContent = slide.cta;
+    heroContent.classList.remove("switching");
+  }, 240);
+}
+
+pageItems.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    setSlide(Number(btn.dataset.slide));
   });
-}
-
-lookTabs.forEach((tab) => {
-  tab.addEventListener("click", () => selectProduct(tab.dataset.product));
 });
 
-hotspots.forEach((spot) => {
-  spot.addEventListener("click", () => selectProduct(spot.dataset.product));
-});
-
-function showToast(message) {
-  toastMessage.textContent = message;
-  toast.classList.add("show");
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => {
-    toast.classList.remove("show");
-  }, 2600);
-}
-
-quickAddBtn.addEventListener("click", () => {
-  cartCount += 1;
-  cartBadge.textContent = String(cartCount);
-  cartBadge.classList.remove("bump");
-  void cartBadge.offsetWidth;
-  cartBadge.classList.add("bump");
-
-  const current = products[activeProductKey];
-  showToast(`${current.title} added to your bag`);
-});
-
-// Mobile drawer toggle
+// Mobile menu drawer toggle
 mobileMenuBtn.addEventListener("click", () => {
   const isOpen = mobileNav.classList.toggle("open");
   mobileMenuBtn.classList.toggle("open", isOpen);
@@ -91,20 +69,19 @@ mobileMenuBtn.addEventListener("click", () => {
   mobileNav.setAttribute("aria-hidden", String(!isOpen));
 });
 
-// Subtle scroll navbar transition
+// Navbar backdrop on scroll
 window.addEventListener("scroll", () => {
-  navbar.classList.toggle("scrolled", window.scrollY > 24);
+  navbar.classList.toggle("scrolled", window.scrollY > 20);
 });
 
-// Subtle pointer parallax on desktop for editorial depth
-const heroSection = document.getElementById("hero");
+// Gentle pointer parallax on desktop
 heroSection.addEventListener("mousemove", (event) => {
-  if (window.innerWidth < 900) return;
-  const xRatio = (event.clientX / window.innerWidth - 0.5) * -14;
-  const yRatio = (event.clientY / window.innerHeight - 0.5) * -10;
-  heroImage.style.transform = `scale(1.05) translate(${xRatio}px, ${yRatio}px)`;
+  if (window.innerWidth < 960) return;
+  const x = (event.clientX / window.innerWidth - 0.5) * -10;
+  const y = (event.clientY / window.innerHeight - 0.5) * -8;
+  heroImage.style.transform = `scale(1.03) translate(${x}px, ${y}px)`;
 });
 
 heroSection.addEventListener("mouseleave", () => {
-  heroImage.style.transform = "scale(1.03) translate(0px, 0px)";
+  heroImage.style.transform = "scale(1.015) translate(0px, 0px)";
 });
